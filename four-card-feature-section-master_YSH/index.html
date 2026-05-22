@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap" rel="stylesheet">
+  <style>
+
+    * { 
+      text-align: center;  
+      font-family: "Poppins", sans-serif;
+      background-color: hsl(0, 0%, 100%); 
+     
+    }
+    .cons{
+      max-width:1500px;
+      margin:auto;
+      padding:40px 20px;
+    }
+    .t{
+      text-align:center;
+      margin-bottom:60px;
+    }
+    .t h1{
+      font-weight:200;
+      font-size:36px;
+    }
+    .t h2{
+      font-size:36px;
+      margin-bottom:20px;
+    }
+    .t p{
+      color:hsl(212, 6%, 44%);
+      max-width:500px;
+      margin:auto;
+      line-height:1.6;
+    }
+    .cds{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:30px;
+      align-items:center;
+    }
+    .middle{
+      display:flex;
+      flex-direction:column;
+      gap:30px;
+    }
+    .code{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.1);
+      height:200px;
+      display:flex;
+      flex-direction:column;
+    }
+    .code h3{
+      margin-bottom:10px;
+    }
+    .code p{
+      color:hsl(212, 6%, 44%);
+      font-size:14px;
+      line-height:1.7;
+    }
+    .code img{
+      width:60px;
+      margin-top:auto;
+      align-self:flex-end;
+    }
+    .sup{
+      border-top:5px solid hsl(180, 62%, 55%);
+    }
+    .tms{
+      border-top:5px solid hsl(0, 78%, 62%);
+    }
+    .Kr{
+      border-top:5px solid hsl(34, 97%, 64%);
+    }
+    .Calc{
+      border-top:5px solid hsl(212, 86%, 64%);
+    }
+
+    @media(max-width:600px){
+      .cds{
+        grid-template-columns:1fr;
+      }
+      .t h1,
+      .t h2{
+        font-size:28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cons">
+
+    <div class="t">
+      <h1>Reliable, efficient delivery</h1>
+      <h2>Powered by Technology</h2>
+
+      <p>
+        Our Artificial Intelligence powered tools use millions of project
+        data points to ensure that your project is successful
+      </p>
+    </div>
+
+    <div class="cds">
+
+
+      <div class="code sup">
+        <h3>Supervisor</h3>
+
+        <p>
+          Monitors activity to identify project roadblocks
+        </p>
+
+        <img src="./images/icon-supervisor.svg" alt="">
+      </div>
+
+
+      <div class="middle">
+
+        <div class="code tms">
+          <h3>Team Builder</h3>
+
+          <p>
+            Scans our talent network to create the optimal team for your project
+          </p>
+
+          <img src="./images/icon-team-builder.svg" alt="">
+        </div>
+
+        <div class="code Kr">
+          <h3>Karma</h3>
+
+          <p>
+            Regularly evaluates our talent to ensure quality
+          </p>
+
+          <img src="./images/icon-karma.svg" alt="">
+        </div>
+
+      </div>
+
+    
+      <div class="code Calc">
+        <h3>Calculator</h3>
+
+        <p>
+          Uses data from past projects to provide better delivery estimates
+        </p>
+
+        <img src="./images/icon-calculator.svg" alt="">
+      </div>
+    </div>
+  </div>
+  
+  <!-- <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </footer> -->
+
+</body>
+</html>
